@@ -13,6 +13,8 @@ export default defineMd3Config({
   description:
     "Documentation for every vaam-apps project, and the Material 3 theme it is built with.",
   cleanUrls: true,
+  // docs/architecture/ is the arc42 of the repository, for contributors: not published.
+  srcExclude: ["architecture/**"],
   lastUpdated: true,
   ignoreDeadLinks: false,
   head: [["link", { rel: "icon", type: "image/svg+xml", href: `${base}logo.svg` }]],

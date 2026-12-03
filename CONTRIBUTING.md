@@ -13,7 +13,11 @@ Node 26 (see `.nvmrc`; 22.12+ works) and pnpm, at the version pinned in
 
 ```sh
 pnpm install
-pnpm dev
+pnpm dev          # build the config entry, then serve the hub with HMR
+pnpm lint         # Biome + markdownlint
+pnpm typecheck    # vue-tsc
+pnpm test         # vitest, including the contrast matrix
+pnpm docs:build   # production build of the hub
 ```
 
 `pnpm dev` builds `dist/config.mjs` first, because the docs site loads the
