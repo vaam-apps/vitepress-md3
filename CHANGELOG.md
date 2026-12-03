@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.0.3](https://github.com/vaam-apps/vitepress-md3/compare/v1.0.2...v1.0.3) (2026-12-03)
+
+
+### Documentation
+
+* add an arc42 of the theme and give the README the short template ([#17](https://github.com/vaam-apps/vitepress-md3/issues/17)) ([acfc2a3](https://github.com/vaam-apps/vitepress-md3/commit/acfc2a3fb868443dfa133450d3d6911bb036ac73))
+
 ## [1.0.2](https://github.com/vaam-apps/vitepress-md3/compare/v1.0.1...v1.0.2) (2026-10-21)
 
 
