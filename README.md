@@ -27,11 +27,13 @@ documentation site, and the hub that lists them all.
 - **Components for docs hubs**: project cards, an Expressive shape library, a
   live palette and a motion demo.
 
-## Use it
+## Install
 
 ```sh
 pnpm add -D @vaam-apps/vitepress-md3 vitepress vue
 ```
+
+## Use it
 
 ```ts
 // .vitepress/config.ts
@@ -54,30 +56,19 @@ Works with VitePress 2 and 1.6; CI builds a fresh consumer site against both on
 every change. The [options reference](https://vaam-apps.github.io/vitepress-md3/guide/configuration)
 covers the rest.
 
-## This repository
+## How it works
 
-| Path          | What                                                             |
-| ------------- | ---------------------------------------------------------------- |
-| `src/node/`   | `@vaam-apps/vitepress-md3/config` — token generation, built      |
-| `src/shared/` | Options, shape, motion and type tokens, used by both halves      |
-| `src/theme/`  | `@vaam-apps/vitepress-md3` — the client theme, shipped as source |
-| `docs/`       | The vaam-apps docs hub, built with the theme                     |
-| `test/`       | Unit tests, and the consumer site the smoke test builds          |
-| `scripts/`    | Shape-CSS and logo generators, the consumer smoke test           |
+- [Architecture](docs/architecture/README.md): the two halves of the package,
+  what each one does, and the docs hub built with them.
+- [The guide](https://vaam-apps.github.io/vitepress-md3/guide/): colour, shape,
+  motion, typography and the components, on the docs site.
 
-```sh
-pnpm install
-pnpm dev          # build the config entry, then serve the hub with HMR
-pnpm lint         # Biome + markdownlint
-pnpm typecheck    # vue-tsc
-pnpm test         # vitest, including the contrast matrix
-pnpm docs:build   # production build of the hub
-```
+## Contributing · Licence
 
 Contributions: see [CONTRIBUTING.md](CONTRIBUTING.md). Pull request titles
 must be conventional commits — they drive releases.
 
-## Credits
+### Credits
 
 Forked from Ziwen Yang's
 [vitepress-material3](https://github.com/zivenyang/vitepress-material3), a
