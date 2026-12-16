@@ -62,7 +62,7 @@ jobs:
     permissions:
       contents: read
       statuses: write
-    uses: vaam-apps/.github/.github/workflows/lint.yml@613f114e54197f20f70676d1d6334f71c98362aa # vaam-apps/.github main
+    uses: vaam-apps/.github/.github/workflows/lint.yml@9967545f75e0f8f2d305a16e54b7d1c381a54138 # vaam-apps/.github main
     with:
       # Generated; Biome and markdownlint own the rest of what super-linter
       # would otherwise argue with.
@@ -78,7 +78,7 @@ jobs:
     permissions:
       security-events: write
       contents: read
-    uses: vaam-apps/.github/.github/workflows/trivy.yml@613f114e54197f20f70676d1d6334f71c98362aa # vaam-apps/.github main
+    uses: vaam-apps/.github/.github/workflows/trivy.yml@9967545f75e0f8f2d305a16e54b7d1c381a54138 # vaam-apps/.github main
     with:
       scanners: "vuln,secret,misconfig"
       upload-sarif: true
